@@ -1,0 +1,15 @@
+# Ignore local virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Ignore private data files and downloads
+*.xlsx
+*.xls
+*.csv
+*.pdf
+
+# Ignore IDE specific settings
+.idea/
+.vscode/
